@@ -1,0 +1,6 @@
+{
+  "name": "Bookbound: Your Story",
+  "description": "An interactive literary role-playing adventure where you step inside classic and custom books, shape relationships, roll fate dice, and influence the story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
